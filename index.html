@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
+
+    <title>Simple Article Listing | devChallenges.io</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        background-color: white;
+      }
+
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        border: 10px;
+        border-color: black;
+        margin: 10% 10%;
+        margin-top: 10px;
+        /* padding: 5px; */
+        font-size: 12px;
+      }
+
+      .author-info a {
+        text-decoration: none;
+      }
+
+      .article {
+        display: flex;
+        flex-direction: column;
+
+        gap: 15px;
+        margin-top: 40px;
+      }
+
+      .img {
+        border-radius: 10px;
+        height: 100px;
+        width: 100px;
+      }
+
+      .subContainer {
+        padding: 0px;
+        margin-right: 0px;
+      }
+
+      .date {
+        padding-top: 20px;
+        /* padding-bottom: 20px; */
+        font-size: x-small;
+        color: gray;
+        font-weight: bolder;
+      }
+
+      .text {
+        text-decoration: black;
+        font-size: medium;
+      }
+      .hero {
+        font-size: 6vw;
+        align-items: center;
+        flex-wrap: wrap;
+        text-align: center;
+      }
+      .slash {
+        text-align: center;
+        color: gray;
+        opacity: 0.5;
+        margin: 30px 0px;
+      }
+      @media (min-width: 640px) {
+        .article {
+          display: flex;
+          flex-direction: row;
+        }
+
+        .text {
+          font-size: xx-large;
+        }
+
+        .subContainer {
+          padding: 20px;
+          margin-right: 10px;
+        }
+
+        .container {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          border: 10px;
+          border-color: black;
+          margin: 20px 100px;
+          margin-top: 20px;
+          padding: 50px 0px;
+          font-size: 30px;
+        }
+
+        .img {
+          height: 150px;
+          width: 150px;
+        }
+
+        .article {
+          display: flex;
+          flex-direction: row;
+          gap: 20px;
+          margin-top: 40px;
+        }
+
+        .date {
+          padding-top: 20px;
+          /* padding-bottom: 20px; */
+          font-size: medium;
+          color: gray;
+          font-weight: bolder;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- 
+
+      We release interesting articles about technology
+    
+      Unlocking the Power of Cloud Computing
+    
+      A Guide to Scalable Solutions
+    
+      November 12, 2024
+    
+      The Future of AI
+    
+      How Machine Learning is Revolutionizing Industries
+    
+      The Impact of 5G on Business
+    
+      How Faster Networks are Transforming the Way We Work
+    
+    -->
+    <div class="container">
+      <div>
+        <h1 class="hero">We release interesting articles about technology</h1>
+        <p class="slash">///////////////////////////</p>
+      </div>
+      <div class="article">
+        <img class="img" src="/resources/photo_1.png" alt="" />
+        <div class="subContainer">
+          <h2 class="text">Unlocking the Power of Cloud Computing: A Guide to Scalable Solutions</h2>
+          <p class="date">November 12,2024</p>
+        </div>
+      </div>
+      <div class="article">
+        <img class="img" src="/resources/photo_3.png" alt="" />
+        <div class="subContainer">
+          <h2 class="text">The Future of AI: How Machine Learning is Revolutionizing Industries</h2>
+          <p class="date">November 12,2024</p>
+        </div>
+      </div>
+      <div class="article">
+        <img class="img" src="/resources/photo_2.png" alt="" />
+        <div class="subContainer">
+          <h2 class="text">The Impact of 5G on Business: How Faster Networks are Transforming the Way We Work</h2>
+          <p class="date">November 12,2024</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="author-info">Coded by <a href="#">Andy Huynh</a> | Challenge by <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.</div>
+  </body>
+</html>
